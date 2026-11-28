@@ -27,7 +27,7 @@ export const TONE_LABEL_COLORS: Record<Tone, string> = {
   note: '#1d4ed8',
   accent: '#7e22ce',
   'peggy-a': '#ae2f37',
-  'peggy-b': '#715CB2',
+  'peggy-b': '#5A4A8E',
 };
 const DARK_TEXT = new Set<Tone>(['warning', 'changed']);
 /** Text color on a tone's label fill. */

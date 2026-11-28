@@ -13,6 +13,8 @@ export const TONE_COLORS: Record<Tone, string> = {
   success: '#16a34a',
   note: '#2563eb',
   accent: '#9333ea',
+  'peggy-a': '#D53740',
+  'peggy-b': '#715CB2',
 };
 /** Fill of each tone's labels and badges: darker than the stroke, so white text stays readable (amber is lighter, with dark text). */
 export const TONE_LABEL_COLORS: Record<Tone, string> = {
@@ -24,6 +26,8 @@ export const TONE_LABEL_COLORS: Record<Tone, string> = {
   success: '#15803d',
   note: '#1d4ed8',
   accent: '#7e22ce',
+  'peggy-a': '#ae2f37',
+  'peggy-b': '#715CB2',
 };
 const DARK_TEXT = new Set<Tone>(['warning', 'changed']);
 /** Text color on a tone's label fill. */

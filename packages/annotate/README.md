@@ -171,7 +171,7 @@ CSS pixels times the device pixel ratio. Times are seconds.
 
 | Part | What it does |
 | --- | --- |
-| `annotations` | `rect`, `ellipse`, `arrow`, `callout`, `step`, `guide`, `measure`, `spotlight`, `magnify`, `redact`, `clicks`, `keys`. Each can have an `id` (arrows and steps can point at it), a `time` window, and a `tone`: `problem`, `warning`, `changed`, `added`, `removed`, `note`, `success`, or `accent`. |
+| `annotations` | `rect`, `ellipse`, `arrow`, `callout`, `step`, `guide`, `measure`, `spotlight`, `magnify`, `redact`, `clicks`, `keys`. Each can have an `id` (arrows and steps can point at it), a `time` window, and a `tone`: `problem`, `warning`, `changed`, `added`, `removed`, `note`, `success`, `accent`, or the Peggy brand tones `peggy-a` (#D53740, labels #ae2f37) and `peggy-b` (#715CB2). |
 | `camera` | `zoom` shots onto a box, and `auto` zoom that follows the recorded `events`: events close together share a shot, and far apart the camera pans straight between them. The camera zooms about the point two shots share, so the subject does not drift. |
 | `events` | Clicks, keys, and typing recorded with a video, for click ripples, key chips, and auto zoom. |
 | `compare` | A before/after wipe between two images, with `[time, position]` keyframes. |

@@ -15,8 +15,8 @@ export const timeSchema = z
 const reference = z.string().min(1).describe('The id of another annotation.');
 const pointOrReference = z.union([pointSchema, reference]);
 
-export const TONES = ['problem', 'warning', 'changed', 'added', 'removed', 'note', 'success', 'accent'] as const;
-export const toneSchema = z.enum(TONES).describe('What the mark means. Colors follow from it.');
+export const TONES = ['problem', 'warning', 'changed', 'added', 'removed', 'note', 'success', 'accent', 'peggy-a', 'peggy-b'] as const;
+export const toneSchema = z.enum(TONES).describe('What the mark means. Colors follow from it. peggy-a and peggy-b are brand tones: peggy-a is #D53740 (label fill #ae2f37), peggy-b is #715CB2.');
 
 const base = {
   id: z.string().min(1).max(100).optional().describe('Lets other annotations refer to this one.'),
